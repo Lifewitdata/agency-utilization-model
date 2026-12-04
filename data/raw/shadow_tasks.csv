@@ -1,0 +1,17 @@
+task_id,task_name,department,task_type,hours_saved_per_week,staff_affected,status,started_week
+S001,Weekly CEO metrics pack,Marketplace,Reporting automation,6,4,Live,2026-09-07
+S002,Marketplace listing QA checks,Marketplace,QA automation,4,3,Live,2026-09-07
+S003,Competitor price watch summary,Marketplace,Research summary,3,2,Live,2026-09-07
+S004,Campaign performance digest,Marketplace,Reporting automation,5,3,Live,2026-09-07
+S005,Creative brief first drafts,Creative,Drafting,7,4,Live,2026-09-07
+S006,Ad copy variants,Creative,Drafting,5,3,Live,2026-09-07
+S007,Asset tagging and search,Creative,QA automation,3,2,Pilot,2026-09-07
+S008,Brand guideline checks,Creative,QA automation,2,2,Pilot,2026-09-07
+S009,Media pacing checks,Media,Reporting automation,5,3,Live,2026-09-07
+S010,Creator shortlist drafts,Media,Research summary,4,2,Live,2026-09-07
+S011,Weekly spend anomaly flags,Media,QA automation,3,2,Live,2026-09-07
+S012,Post-campaign summary drafts,Media,Drafting,2,2,Pilot,2026-09-07
+S013,SQL query first drafts,Data,Drafting,6,3,Live,2026-09-07
+S014,Dashboard annotation summaries,Data,Reporting automation,4,2,Live,2026-09-07
+S015,Data quality flag triage,Data,QA automation,5,3,Live,2026-09-07
+S016,Meeting notes to action lists,Data,Research summary,2,2,Pilot,2026-09-07

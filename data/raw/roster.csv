@@ -1,0 +1,25 @@
+employee_id,name,department,managing_director,role,seniority,weekly_capacity_hours,cost_rate_usd_per_hr,billable_rate_usd_per_hr,start_date,employment_type
+E001,Lena Ortiz,Marketplace,Anita Desai,Senior Marketplace Manager,senior,40,62,210,2024-03-01,Full-time
+E002,Tom Becker,Marketplace,Anita Desai,Marketplace Manager,mid,40,48,175,2025-01-15,Full-time
+E003,Aisha Khan,Marketplace,Anita Desai,Marketplace Analyst,junior,40,34,140,2025-01-15,Full-time
+E004,Diego Fuentes,Marketplace,Anita Desai,Marketplace Analyst,junior,40,34,140,2025-01-15,Full-time
+E005,Grace Liu,Marketplace,Anita Desai,Senior Marketplace Analyst,senior,40,55,190,2024-03-01,Full-time
+E006,Omar Haddad,Marketplace,Anita Desai,Marketplace Manager,mid,40,48,175,2025-01-15,Full-time
+E007,Nina Petrova,Creative,Marcus Bell,Creative Director,senior,40,70,230,2024-03-01,Full-time
+E008,Sam Whitaker,Creative,Marcus Bell,Senior Designer,senior,40,58,200,2024-03-01,Full-time
+E009,Zoe Almeida,Creative,Marcus Bell,Designer,mid,40,45,165,2025-01-15,Full-time
+E010,Ben Carter,Creative,Marcus Bell,Copywriter,mid,40,44,160,2025-01-15,Full-time
+E011,Maya Singh,Creative,Marcus Bell,Designer,junior,40,33,135,2025-01-15,Full-time
+E012,Leo Moreau,Creative,Marcus Bell,Motion Designer,mid,40,47,170,2025-01-15,Full-time
+E013,Rachel Kim,Media,Sofia Reyes,Senior Media Buyer,senior,40,60,205,2024-03-01,Full-time
+E014,Alex Novak,Media,Sofia Reyes,Media Buyer,mid,40,48,175,2025-01-15,Full-time
+E015,Priya Nair,Media,Sofia Reyes,Media Analyst,junior,40,35,145,2025-01-15,Full-time
+E016,Chris Doyle,Media,Sofia Reyes,Senior Media Analyst,senior,40,56,195,2024-03-01,Full-time
+E017,Sofia Marques,Media,Sofia Reyes,Media Buyer,mid,40,47,170,2025-01-15,Full-time
+E018,Dan Osei,Media,Sofia Reyes,Media Analyst,junior,40,34,140,2025-01-15,Full-time
+E019,Elena Rossi,Data,James Okafor,Senior Data Analyst,senior,40,62,210,2024-03-01,Full-time
+E020,Vikram Mehta,Data,James Okafor,Data Analyst,mid,40,48,175,2025-01-15,Full-time
+E021,Hannah Cole,Data,James Okafor,Data Engineer,mid,40,52,185,2025-01-15,Full-time
+E022,Yusuf Ali,Data,James Okafor,Junior Data Analyst,junior,40,33,135,2025-01-15,Full-time
+E023,Clara Jensen,Data,James Okafor,Senior Data Scientist,senior,40,66,220,2024-03-01,Full-time
+E024,Noah Park,Data,James Okafor,Analytics Engineer,mid,40,50,180,2025-01-15,Full-time

@@ -1,0 +1,21 @@
+deal_id,deal_name,prospect_client,department,stage,amount_usd,probability,weighted_amount_usd,hours_required,weighted_hours,expected_close_week,owner,source
+D001,Marketplace launch — Aurora Skincare,Aurora Skincare,Marketplace,Negotiation,120000,0.75,90000.0,320,240.0,2026-11-02,Lena Ortiz,Inbound
+D002,Q4 marketplace sprint — Beacon Outdoors,Beacon Outdoors,Marketplace,Proposal,85000,0.5,42500.0,240,120.0,2026-11-09,Tom Becker,Referral
+D003,Holiday marketplace build — Copper Kitchen,Copper Kitchen,Marketplace,Discovery,60000,0.25,15000.0,180,45.0,2026-11-16,Grace Liu,Inbound
+D004,New marketplace client — Drift Goods,Drift Goods,Marketplace,Prospecting,95000,0.1,9500.0,260,26.0,2026-11-23,Omar Haddad,Outbound
+D005,Brand refresh — Fern & Fable,Fern & Fable,Creative,Negotiation,90000,0.75,67500.0,280,210.0,2026-11-02,Nina Petrova,Existing client
+D006,Campaign creative — Juniper Home,Juniper Home,Creative,Proposal,55000,0.5,27500.0,160,80.0,2026-11-09,Sam Whitaker,Existing client
+D007,Product launch creative — Lumen Labs,Lumen Labs,Creative,Discovery,70000,0.25,17500.0,200,50.0,2026-11-16,Zoe Almeida,Inbound
+D008,Social creative retainer — Pico Foods,Pico Foods,Creative,Prospecting,48000,0.1,4800.0,140,14.0,2026-11-23,Ben Carter,Outbound
+D009,Paid media scale-up — Harbor & Co,Harbor & Co,Media,Negotiation,180000,0.75,135000.0,300,225.0,2026-11-02,Rachel Kim,Existing client
+D010,Creator campaign — Solstice Fitness,Solstice Fitness,Media,Proposal,110000,0.5,55000.0,260,130.0,2026-11-09,Alex Novak,Existing client
+D011,Media mix test — Velvet Pet Co,Velvet Pet Co,Media,Discovery,65000,0.25,16250.0,180,45.0,2026-11-16,Chris Doyle,Existing client
+D012,New media client — North Peak Gear,North Peak Gear,Media,Prospecting,140000,0.1,14000.0,320,32.0,2026-11-23,Sofia Marques,Outbound
+D013,Media audit — Field & Stream Co,Field & Stream Co,Media,Proposal,40000,0.5,20000.0,120,60.0,2026-11-09,Priya Nair,Inbound
+D014,Reporting automation — Atlas Coffee,Atlas Coffee,Data,Negotiation,75000,0.75,56250.0,220,165.0,2026-11-02,Elena Rossi,Existing client
+D015,Dashboard rebuild — Bluebird Travel,Bluebird Travel,Data,Proposal,68000,0.5,34000.0,200,100.0,2026-11-09,Vikram Mehta,Existing client
+D016,Attribution model — Cascade Toys,Cascade Toys,Data,Discovery,92000,0.25,23000.0,260,65.0,2026-11-16,Clara Jensen,Inbound
+D017,Data warehouse scoping — Halo Bank,Halo Bank,Data,Prospecting,150000,0.1,15000.0,300,30.0,2026-11-23,Hannah Cole,Outbound
+D018,Weekly CEO metrics pack — Harbor & Co,Harbor & Co,Data,Won,30000,1.0,30000.0,80,80.0,2026-10-26,Noah Park,Existing client
+D019,Marketplace audit — Drift Goods,Drift Goods,Marketplace,Lost,45000,0.0,0.0,120,0.0,2026-10-19,Aisha Khan,Outbound
+D020,Creative sprint — Pico Foods,Pico Foods,Creative,Won,38000,1.0,38000.0,110,110.0,2026-10-26,Maya Singh,Inbound
